@@ -1,0 +1,241 @@
+city,place,type,time_required,cost,rating,description,activity
+
+Manali,Solang Valley,Adventure,3,500,4.7,snow adventure,Paragliding
+Manali,Rohtang Pass,Nature,5,800,4.8,mountains scenic,Snow biking
+Manali,Hidimba Temple,Spiritual,2,100,4.5,temple peaceful,Meditation
+Manali,Mall Road,Shopping,2,300,4.4,local market,Shopping & food
+Manali,Jogini Waterfall,Nature,3,200,4.6,waterfall trek,Trekking
+Manali,Old Manali,Relaxation,3,300,4.5,calm cafes,Food & chill
+Manali,Bhrigu Lake,Nature,6,700,4.8,high altitude lake,Trekking
+Manali,Beas River,Nature,3,300,4.6,river rafting,Rafting
+Manali,Van Vihar,Nature,2,100,4.4,forest park,Relax
+
+Goa,Baga Beach,Relaxation,4,0,4.6,beach party,Beach fun
+Goa,Calangute Beach,Relaxation,3,0,4.5,beach popular,Swimming
+Goa,Fort Aguada,Historic,2,200,4.5,fort history,Explore fort
+Goa,Anjuna Market,Shopping,3,500,4.3,street market,Shopping
+Goa,Palolem Beach,Relaxation,4,0,4.7,clean beach,Swimming
+Goa,Dudhsagar Falls,Nature,5,600,4.8,waterfall,Trekking
+Goa,Vagator Beach,Relaxation,3,0,4.6,cliff beach,Sunset view
+Goa,Chapora Fort,Historic,2,200,4.5,fort ruins,Photography
+Goa,Butterfly Beach,Nature,4,0,4.7,hidden beach,Explore
+Goa,Colva Beach,Relaxation,3,0,4.5,quiet beach,Swimming
+Goa,Arambol Beach,Relaxation,4,0,4.6,peaceful vibe,Relax
+Goa,Reis Magos Fort,Historic,2,200,4.4,fort,Explore
+
+Delhi,India Gate,Historic,2,0,4.7,monument,Walk
+Delhi,Red Fort,Historic,3,500,4.6,mughal fort,Explore history
+Delhi,Qutub Minar,Historic,2,400,4.6,tower,Photography
+Delhi,Connaught Place,Shopping,3,700,4.5,modern market,Shopping & cafes
+Delhi,Lotus Temple,Spiritual,2,0,4.6,peaceful temple,Meditation
+Delhi,Chandni Chowk,Shopping,3,300,4.5,street market,Food & shopping
+Delhi,Akshardham Temple,Spiritual,4,200,4.8,grand temple,Visit
+Delhi,Humayun Tomb,Historic,3,300,4.6,mughal tomb,Explore
+Delhi,Dilli Haat,Shopping,3,200,4.5,cultural market,Shopping
+Delhi,National Museum,Historic,3,300,4.6,history museum,Explore
+Delhi,Lodhi Garden,Nature,2,0,4.6,green park,Walk
+Delhi,Select Citywalk Mall,Shopping,3,800,4.5,modern mall,Shopping
+
+Jaipur,Amber Fort,Historic,4,500,4.7,royal fort,Explore
+Jaipur,Hawa Mahal,Historic,2,200,4.5,palace,Photography
+Jaipur,City Palace,Historic,3,400,4.6,royal museum,Visit
+Jaipur,Nahargarh Fort,Historic,3,300,4.6,hill fort,Sunset view
+Jaipur,Jal Mahal,Historic,2,100,4.4,water palace,Photography
+Jaipur,Albert Hall Museum,Historic,3,300,4.6,museum,Explore
+Jaipur,Jaigarh Fort,Historic,4,400,4.7,fort view,Explore
+Jaipur,Bapu Bazaar,Shopping,3,200,4.4,local shopping,Shopping
+Jaipur,Patrika Gate,Modern,2,100,4.7,colorful gate,Photography
+Jaipur,Galta Ji Temple,Spiritual,3,200,4.6,monkey temple,Visit
+Jaipur,World Trade Park,Shopping,3,700,4.5,mall,Shopping
+Jaipur,Chokhi Dhani,Cultural,4,1200,4.7,ethnic village,Cultural show
+
+Mumbai,Gateway of India,Historic,2,0,4.6,monument,Photos
+Mumbai,Marine Drive,Nature,3,0,4.7,sea view,Walk
+Mumbai,Juhu Beach,Relaxation,3,0,4.5,beach,Street food
+Mumbai,Elephanta Caves,Historic,4,600,4.6,ancient caves,Explore
+Mumbai,Colaba Causeway,Shopping,3,400,4.5,street shopping,Shopping
+Mumbai,Siddhivinayak Temple,Spiritual,2,100,4.7,temple visit,Prayer
+Mumbai,Sanjay Gandhi Park,Nature,4,300,4.6,national park,Safari
+Mumbai,Haji Ali Dargah,Spiritual,2,0,4.6,sea mosque,Visit
+Mumbai,Bandra Bandstand,Nature,2,0,4.6,sea rocks,Walk
+Mumbai,Film City,Modern,4,800,4.5,film studio,Tour
+Mumbai,Chowpatty Beach,Relaxation,3,0,4.5,street food,Relax
+
+Bangalore,Lalbagh Garden,Nature,2,50,4.6,garden,Relax
+Bangalore,Cubbon Park,Nature,2,0,4.5,park,Walking
+Bangalore,UB City Mall,Shopping,3,800,4.4,luxury mall,Shopping
+Bangalore,Bannerghatta Zoo,Adventure,4,500,4.5,zoo safari,Safari ride
+Bangalore,Wonderla Park,Adventure,5,1200,4.7,amusement park,Rides
+Bangalore,ISKCON Temple,Spiritual,2,0,4.7,temple,Prayer
+Bangalore,Nandi Hills,Nature,4,300,4.7,sunrise point,Trekking
+Bangalore,Commercial Street,Shopping,3,400,4.5,market,Shopping
+Bangalore,Orion Mall,Shopping,3,700,4.5,mall,Shopping
+Bangalore,Innovative Film City,Adventure,5,1200,4.6,theme park,Rides
+Bangalore,Ulsoor Lake,Nature,3,100,4.5,lake,Boating
+Bangalore,Visvesvaraya Industrial and Technological Museum,Historic,3,200,4.6,science museum,Explore
+Varanasi,Dashashwamedh Ghat,Spiritual,2,0,4.9,main ghat,Ganga Aarti
+Varanasi,Manikarnika Ghat,Spiritual,2,0,4.7,cremation ghat,Explore
+Varanasi,Assi Ghat,Relaxation,3,0,4.6,peaceful ghat,Walk
+
+Rishikesh,Neer Garh Waterfall,Nature,3,200,4.6,waterfall,Trekking
+Rishikesh,Beatles Ashram,Historic,3,300,4.7,ashram ruins,Explore
+Rishikesh,Shivpuri,Adventure,4,800,4.8,rafting point,Rafting
+
+Amritsar,Durgiana Temple,Spiritual,2,0,4.6,temple,Visit
+Amritsar,Ram Bagh Garden,Nature,2,0,4.5,garden,Relax
+Amritsar,Hall Bazaar,Shopping,3,300,4.5,market,Shopping
+
+Chandigarh,Elante Mall,Shopping,3,800,4.6,mall,Shopping
+Chandigarh,Japanese Garden,Nature,2,0,4.5,garden,Walk
+Chandigarh,Le Corbusier Centre,Historic,2,200,4.4,museum,Explore
+
+Pune,Sinhagad Fort,Adventure,4,300,4.7,fort trek,Trekking
+Pune,Parvati Hill,Nature,3,200,4.6,view point,Climb
+Pune,Phoenix Mall,Shopping,3,900,4.5,mall,Shopping
+
+Hyderabad,Chowmahalla Palace,Historic,3,300,4.7,palace,Explore
+Hyderabad,Necklace Road,Nature,2,0,4.6,lake road,Walk
+Hyderabad,GVK One Mall,Shopping,3,800,4.5,mall,Shopping
+
+Kolkata,Dakshineswar Temple,Spiritual,3,100,4.8,temple,Prayer
+Kolkata,Eco Park,Nature,4,200,4.7,park,Explore
+Kolkata,Quest Mall,Shopping,3,1000,4.6,mall,Shopping
+
+Ahmedabad,Adalaj Stepwell,Historic,3,200,4.7,stepwell,Explore
+Ahmedabad,Law Garden Market,Shopping,3,300,4.5,street market,Shopping
+Ahmedabad,Sabarmati Riverfront,Nature,3,0,4.6,riverfront,Walk
+
+Lucknow,Ambedkar Park,Modern,3,200,4.6,park,Walk
+Lucknow,Chota Imambara,Historic,3,300,4.7,monument,Explore
+Lucknow,Aminabad Market,Shopping,3,300,4.5,market,Shopping
+
+Indore,Lal Bagh Palace,Historic,3,300,4.6,palace,Explore
+Indore,Chappan Dukan,Food,3,400,4.8,food street,Eating
+Indore,Ralamandal Wildlife,Nature,4,300,4.6,forest,Safari
+
+Bhopal,Bhojpur Temple,Spiritual,3,200,4.7,temple,Visit
+Bhopal,Sanchi Stupa,Historic,4,400,4.8,buddhist site,Explore
+Bhopal,DB City Mall,Shopping,3,800,4.5,mall,Shopping
+
+Nagpur,Futala Lake,Nature,3,100,4.5,lake,Relax
+Nagpur,Dragon Palace Temple,Spiritual,3,200,4.7,temple,Visit
+Nagpur,Sitabuldi Market,Shopping,3,300,4.4,market,Shopping
+
+Surat,Ubharat Beach,Relaxation,4,0,4.5,beach,Relax
+Surat,Dutch Garden,Historic,2,100,4.4,garden,Walk
+Surat,Iscon Mall,Shopping,3,700,4.5,mall,Shopping
+
+Chennai,Fort St George,Historic,3,300,4.6,fort,Explore
+Chennai,Santhome Church,Spiritual,2,100,4.7,church,Visit
+Chennai,T Nagar Market,Shopping,4,500,4.6,market,Shopping
+
+Bangalore,HAL Aerospace Museum,Historic,3,300,4.6,museum,Explore
+Bangalore,Snow City,Adventure,4,900,4.5,indoor snow,Rides
+Bangalore,Forum Mall,Shopping,3,800,4.5,mall,Shopping
+
+Kerala,Bekal Fort,Historic,3,300,4.7,sea fort,Explore
+Kerala,Poovar Island,Nature,4,800,4.8,island,Boat ride
+Kerala,Cherai Beach,Relaxation,4,0,4.6,beach,Relax
+
+Goa,Sinquerim Beach,Relaxation,3,0,4.5,beach,Swimming
+Goa,Mangeshi Temple,Spiritual,2,100,4.7,temple,Prayer
+Goa,Saturday Night Market,Shopping,4,500,4.6,night market,Shopping
+
+Delhi,Raj Ghat,Historic,2,0,4.6,memorial,Visit
+Delhi,Sarojini Nagar Market,Shopping,3,300,4.7,market,Shopping
+Delhi,Adventure Island,Adventure,5,1200,4.5,amusement park,Rides
+
+Jaipur,Kanak Vrindavan,Nature,2,100,4.5,garden,Relax
+Jaipur,Central Park Jaipur,Nature,2,0,4.6,park,Walk
+Jaipur,Johari Bazaar,Shopping,3,400,4.6,jewelry market,Shopping
+
+Mumbai,EsselWorld,Adventure,6,1500,4.6,amusement park,Rides
+Mumbai,Global Vipassana Pagoda,Spiritual,3,200,4.7,meditation center,Meditation
+Mumbai,Infinity Mall,Shopping,3,800,4.5,mall,Shopping
+Leh,Shanti Stupa,Spiritual,2,100,4.8,white dome,Peace view
+Leh,Leh Palace,Historic,3,300,4.7,old palace,Explore
+Leh,Zanskar Valley,Nature,6,1800,4.9,valley,Adventure travel
+
+Darjeeling,Himalayan Railway,Historic,3,500,4.8,toy train,Ride
+Darjeeling,Peace Pagoda,Spiritual,2,200,4.7,pagoda,Visit
+Darjeeling,Rock Garden,Nature,3,300,4.6,garden,Explore
+
+Ooty,Pykara Lake,Nature,3,200,4.6,lake,Boating
+Ooty,Emerald Lake,Nature,3,200,4.7,scenic lake,Photography
+Ooty,Thread Garden,Modern,2,100,4.5,art garden,Explore
+
+Mysore,St Philomena Church,Spiritual,2,100,4.7,church,Visit
+Mysore,Zoo Mysore,Adventure,4,300,4.6,zoo,Explore
+Mysore,Karanji Lake,Nature,3,200,4.6,lake,Relax
+
+Coorg,Mandalpatti Peak,Nature,4,500,4.8,view point,Trekking
+Coorg,Dubare Elephant Camp,Adventure,4,600,4.7,elephant camp,Interaction
+Coorg,Irupu Falls,Nature,3,300,4.6,waterfall,Explore
+
+Andaman,Elephant Beach,Adventure,4,1500,4.9,coral beach,Snorkeling
+Andaman,Neil Island,Nature,5,1200,4.8,island,Explore
+Andaman,North Bay Island,Adventure,4,1400,4.8,water sports,Scuba
+
+Lonavala,Lion Point,Nature,2,100,4.6,view point,Photography
+Lonavala,Rajmachi Fort,Adventure,5,500,4.7,fort trek,Trekking
+Lonavala,Wax Museum,Modern,2,300,4.5,museum,Explore
+
+Kashmir,Dal Lake,Nature,4,800,4.9,lake,Shikara ride
+Kashmir,Mughal Gardens,Nature,3,300,4.8,garden,Walk
+Kashmir,Shankaracharya Temple,Spiritual,3,200,4.7,temple,Visit
+
+Sikkim,Yumthang Valley,Nature,5,1200,4.9,valley,Explore
+Sikkim,Zero Point,Adventure,6,1500,4.9,snow point,Adventure
+Sikkim,Rumtek Monastery,Spiritual,3,300,4.8,monastery,Visit
+
+Thailand,Krabi Beach,Relaxation,4,0,4.8,beach,Relax
+Thailand,James Bond Island,Nature,5,1500,4.9,island,Boat tour
+Thailand,Wat Pho,Spiritual,3,400,4.8,temple,Visit
+
+Singapore,Merlion Park,Modern,2,0,4.7,landmark,Photography
+Singapore,Singapore Zoo,Adventure,5,1500,4.9,zoo,Safari
+Singapore,Little India,Cultural,3,500,4.7,cultural area,Explore
+
+Malaysia,Genting Highlands,Adventure,5,1500,4.8,hill resort,Rides
+Malaysia,Sunway Lagoon,Adventure,5,1800,4.8,theme park,Rides
+Malaysia,Penang Hill,Nature,4,1000,4.7,hill view,Explore
+
+Bali,Tegallalang Rice Terrace,Nature,3,300,4.9,rice fields,Photography
+Bali,Mount Batur,Adventure,5,1200,4.8,volcano trek,Hiking
+Bali,Jimbaran Beach,Relaxation,4,0,4.7,beach,Dining
+
+Nepal,Durbar Square,Historic,3,300,4.7,heritage site,Explore
+Nepal,Swayambhunath,Spiritual,3,300,4.8,monkey temple,Visit
+Nepal,Annapurna Base Camp,Adventure,7,3000,4.9,trekking,Trekking
+
+Bhutan,Dochula Pass,Nature,3,500,4.8,mountain pass,View
+Bhutan,Paro Dzong,Historic,3,400,4.7,fort,Explore
+Bhutan,Buddha Dordenma,Spiritual,2,300,4.8,giant statue,Visit
+
+Egypt,Valley of Kings,Historic,4,1200,4.9,tombs,Explore
+Egypt,Abu Simbel,Historic,5,1500,4.9,temples,Explore
+Egypt,Alexandria Library,Modern,3,800,4.7,library,Visit
+
+Rome,Roman Forum,Historic,3,600,4.8,ruins,Explore
+Rome,Castel Sant Angelo,Historic,3,700,4.7,castle,Explore
+Rome,Trastevere,Modern,3,0,4.7,area,Walk
+
+Spain,Camp Nou,Modern,3,700,4.8,stadium,Tour
+Spain,Ibiza Beach,Relaxation,4,0,4.8,party beach,Relax
+Spain,Seville Cathedral,Historic,3,800,4.9,cathedral,Explore
+
+Germany,Cologne Cathedral,Historic,3,0,4.8,cathedral,Explore
+Germany,Berlin Wall,Historic,2,0,4.7,memorial,Visit
+Germany,Miniatur Wunderland,Modern,3,900,4.8,model museum,Explore
+
+Switzerland,Zermatt Village,Nature,4,1500,4.9,village,Explore
+Switzerland,Matterhorn,Nature,6,2500,4.9,mountain,Climb
+Switzerland,Interlaken,Nature,5,2000,4.9,adventure hub,Paragliding
+
+Canada,Capilano Bridge,Adventure,3,800,4.8,suspension bridge,Walk
+Canada,Stanley Park,Nature,4,0,4.7,park,Cycling
+Canada,Old Quebec,Historic,3,600,4.7,heritage town,Explore
+
+Australia,Sydney Tower,Modern,3,900,4.7,tower,View
+Australia,Whitehaven Beach,Relaxation,5,2000,4.9,white sand,Relax
+Australia,Uluru,Nature,6,2500,4.9,rock formation,Explore
